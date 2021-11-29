@@ -3,6 +3,7 @@ You can find all the codes in the project `UseCases`.
 # used namespaces
 ```csharp
 using System;
+using System.Linq;
 
 using YiJingFramework.StemsAndBranches;
 ```
