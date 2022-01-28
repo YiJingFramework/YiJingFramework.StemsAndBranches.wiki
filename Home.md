@@ -6,4 +6,4 @@ This package provides the basic support of the heavenly stems and earthly branch
 
 [Here](./Use-Cases) are some use cases of this package.
 
-[Here](./Extensions) we provides some frequently-used extensions as a substitute for [YiJingFramework.StemsAndBranches.Relationships](https://github.com/YiJingFramework/YiJingFramework.StemsAndBranches.Relationships.git).
+Some frequently-used extensions are provided [here](./Extensions) as a substitute for the original planned package [YiJingFramework.StemsAndBranches.Relationships](https://github.com/YiJingFramework/YiJingFramework.StemsAndBranches.Relationships.git).
