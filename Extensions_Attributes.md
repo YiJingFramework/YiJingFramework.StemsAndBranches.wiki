@@ -1,8 +1,8 @@
-此拓展提供干支的阴阳五行属性的支持。
+此扩展提供干支的阴阳五行属性的支持。
 
 This extension provides yin-yang attributes and five element attributes of stems and branches.
 
-下表为此拓展所提供的结果。在使用前请确认是否符合你的流派。
+下表为此扩展所提供的结果。在使用前请确认是否符合你的流派。
 
 Here's a table for this extension's result. Make sure it matches your expectation before using:
 

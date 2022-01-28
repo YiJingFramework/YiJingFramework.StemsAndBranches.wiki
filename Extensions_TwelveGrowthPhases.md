@@ -1,8 +1,8 @@
-此拓展提供十二长生运的支持，目前只有五行十二长生。
+此扩展提供十二长生运的支持，目前只有五行十二长生。
 
 This extension provides the twelve growth phases (of five elements only currently).
 
-此拓展以水土同长生，具体结果可见下表。如有火土同长生的需要，调整字典 `zhangShengOfElements` 中 `FiveElement.Earth` 所对应的值即可。
+此扩展以水土同长生，具体结果可见下表。如有火土同长生的需要，调整字典 `zhangShengOfElements` 中 `FiveElement.Earth` 所对应的值即可。
 
 Water and Earth will share the same phases in this extension, and the specific results are shown in the table below. If you want the Fire and Earth sharing the same ones, just modify the value of `FiveElement.Earth` in dictionary `zhangShengOfElements`.
 
