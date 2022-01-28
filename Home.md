@@ -8,7 +8,7 @@ Welcome to the `YiJingFramework.StemsAndBranches` wiki!
 
 This package provides the basic support of the heavenly stems and earthly branches.
 
-[这里](./Use-Cases)有一些用例。
+[这里](./Use-Cases)提供了一些用例。
 
 [Here](./Use-Cases) are some use cases of this package.
 
