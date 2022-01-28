@@ -11,7 +11,13 @@ using YiJingFramework.StemsAndBranches;
 # to get or convert stems and branches
 ```csharp
 HeavenlyStem jia = new HeavenlyStem(1);
-EarthlyBranch xu = (EarthlyBranch)(-2);
+HeavenlyStem yi = jia.Next(); // the first stem after Jia
+
+EarthlyBranch you = (EarthlyBranch)(-2);
+EarthlyBranch shen = you.Next(-25); // the 25th branch before You
+// It will be the same if you use '-1' or '11',
+// since the branches is a cycle with 12 elements.
+
 // for stems:
 // ...
 // -1: 壬 Ren *
