@@ -1,6 +1,6 @@
 Welcome to the `YiJingFramework.StemsAndBranches` wiki!
 
-`YiJingFramework.StemsAndBranches` 是 `YiJingFramework` 一系列库中的一个包。
+`YiJingFramework.StemsAndBranches` 是 `YiJingFramework` 系列库中的一个包。
 
 `YiJingFramework.StemsAndBranches` is one of the package in the `YiJingFramework` library group.
 
