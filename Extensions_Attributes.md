@@ -6,57 +6,15 @@ This extension provides yin-yang attributes and five element attributes of stems
 
 Here's a table for this extension's result. Make sure it matches your expectation before using:
 
-|干支|阴阳|五行|
-|:-:|:-:|:-:|
-|甲|阳|木|
-|乙|阴|木|
-|丙|阳|火|
-|丁|阴|火|
-|戊|阳|土|
-|己|阴|土|
-|庚|阳|金|
-|辛|阴|金|
-|壬|阳|水|
-|癸|阴|水|
-|-|-|-|
-|子|阳|水|
-|丑|阴|土|
-|寅|阳|木|
-|卯|阴|木|
-|辰|阳|土|
-|巳|阴|火|
-|午|阳|火|
-|未|阴|土|
-|申|阳|金|
-|酉|阴|金|
-|戌|阳|土|
-|亥|阴|水|
+|干支|甲|乙|丙|丁|戊|己|庚|辛|壬|癸|-|子|丑|寅|卯|辰|巳|午|未|申|酉|戌|亥|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|阴阳|阳|阴|阳|阴|阳|阴|阳|阴|阳|阴|-|阳|阴|阳|阴|阳|阴|阳|阴|阳|阴|阳|阴|
+|五行|木|木|火|火|土|土|金|金|水|水|-|水|土|木|木|土|火|火|土|金|金|土|水|
 
-|stem or branch|yin-yang|five element|
-|:-:|:-:|:-:|
-|Jia|Yang|Wood|
-|Yi|Yin|Wood|
-|Bing|Yang|Fire|
-|Ding|Yin|Fire|
-|Wu|Yang|Earth|
-|Ji|Yin|Earth|
-|Geng|Yang|Metal|
-|Xin|Yin|Metal|
-|Ren|Yang|Water|
-|Gui|Yin|Water|
-|-|-|-|
-|Zi|Yang|Water|
-|Chou|Yin|Earth|
-|Yin|Yang|Wood|
-|Mao|Yin|Wood|
-|Chen|Yang|Earth|
-|Si|Yin|Fire|
-|Wu|Yang|Fire|
-|Wei|Yin|Earth|
-|Shen|Yang|Metal|
-|You|Yin|Metal|
-|Xu|Yang|Earth|
-|Hai|Yin|Water|
+|stems and branches|Jia|Yi|Bing|Ding|Wu|Ji|Geng|Xin|Ren|Gui|-|Zi|Chou|Yin|Mao|Chen|Si|Wu|Wei|Shen|You|Xu|Hai|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|yin-yang|Yang|Yin|Yang|Yin|Yang|Yin|Yang|Yin|Yang|Yin|-|Yang|Yin|Yang|Yin|Yang|Yin|Yang|Yin|Yang|Yin|Yang|Yin|
+|five element|Wood|Wood|Fire|Fire|Earth|Earth|Metal|Metal|Water|Water|-|Water|Earth|Wood|Wood|Earth|Fire|Fire|Earth|Metal|Metal|Earth|Water|
 
 ---
 
