@@ -6,8 +6,6 @@ Welcome to the `YiJingFramework.StemsAndBranches` wiki!
 
 此包提供对天干地支的基本支持。
 
-[这里](./Related-Packages)可以找到所谓相关的包。
-
 [这里](./Use-Cases)提供了此包的一些用例。
 
 [这里](./Extensions)有我们提供的一些常用的扩展。
