@@ -1,10 +1,6 @@
 此扩展提供十二长生运的支持，目前只有五行十二长生。
 
-This extension provides the twelve growth phases (of five elements only currently).
-
 此扩展以水土同长生，具体结果可见下表。如有火土同长生的需要，调整字典 `zhangShengOfElements` 中 `FiveElement.Earth` 所对应的值即可。
-
-Water and Earth will share the same phases in this extension, and the specific results are shown in the table below. If you want the Fire and Earth sharing the same ones, just modify the value of `FiveElement.Earth` in dictionary `zhangShengOfElements`.
 
 |五行|长生|沐浴|冠带|临官|帝旺|衰|病|死|墓|绝|胎|养|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -14,6 +10,10 @@ Water and Earth will share the same phases in this extension, and the specific r
 |水|申|酉|戌|亥|子|丑|寅|卯|辰|巳|午|未|
 |土|申|酉|戌|亥|子|丑|寅|卯|辰|巳|午|未|
 
+This extension provides the twelve growth phases (of five elements only currently).
+
+Water and Earth will share the same phases in this extension, and the specific results are shown in the table below. If you want the Fire and Earth sharing the same ones, just modify the value of `FiveElement.Earth` in dictionary `zhangShengOfElements`.
+
 |FiveElement|ZhangSheng|MuYu|GuanDai|LinGuan|DiWang|Shuai|Bing|Si|Mu|Jue|Tai|Yang|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |Wood|Hai|Zi|Chou|Yin|Mao|Chen|Si|Wu|Wei|Shen|You|Xu|
@@ -21,9 +21,10 @@ Water and Earth will share the same phases in this extension, and the specific r
 |Metal|Si|Wu|Wei|Shen|You|Xu|Hai|Zi|Chou|Yin|Mao|Chen|
 |Water|Shen|You|Xu|Hai|Zi|Chou|Yin|Mao|Chen|Si|Wu|Wei|
 |Earth|Shen|You|Xu|Hai|Zi|Chou|Yin|Mao|Chen|Si|Wu|Wei|
+
 ---
 
-**代码 Codes**
+**Codes**
 ```csharp
 using YiJingFramework.FiveElements;
 using YiJingFramework.StemsAndBranches;
@@ -77,7 +78,7 @@ namespace ExtensionsOfStemsAndBranches
 }
 ```
 
-**用例 Usage**
+**Usage**
 ```csharp
 [TestMethod()]
 public void Usage()

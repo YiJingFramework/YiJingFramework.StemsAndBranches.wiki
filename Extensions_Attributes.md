@@ -1,15 +1,15 @@
 此扩展提供干支的阴阳五行属性的支持。
 
-This extension provides yin-yang attributes and five element attributes of stems and branches.
-
 下表为此扩展所提供的结果。在使用前请确认是否符合你的流派。
-
-Here's a table for this extension's result. Make sure it matches your expectation before using:
 
 |干支|甲|乙|丙|丁|戊|己|庚|辛|壬|癸|-|子|丑|寅|卯|辰|巳|午|未|申|酉|戌|亥|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |阴阳|阳|阴|阳|阴|阳|阴|阳|阴|阳|阴|-|阳|阴|阳|阴|阳|阴|阳|阴|阳|阴|阳|阴|
 |五行|木|木|火|火|土|土|金|金|水|水|-|水|土|木|木|土|火|火|土|金|金|土|水|
+
+This extension provides yin-yang attributes and five element attributes of stems and branches.
+
+Here's a table for this extension's result. Make sure it matches your expectation before using:
 
 |stems and branches|Jia|Yi|Bing|Ding|Wu|Ji|Geng|Xin|Ren|Gui|-|Zi|Chou|Yin|Mao|Chen|Si|Wu|Wei|Shen|You|Xu|Hai|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -18,7 +18,7 @@ Here's a table for this extension's result. Make sure it matches your expectatio
 
 ---
 
-**代码 Codes**
+**Codes**
 
 ```csharp
 using YiJingFramework.Core;
@@ -61,7 +61,7 @@ namespace ExtensionsOfStemsAndBranches
 }
 ```
 
-**用例 Usage**
+**Usage**
 
 ```csharp
 [TestMethod()]

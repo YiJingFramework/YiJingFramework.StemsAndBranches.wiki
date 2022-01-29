@@ -1,8 +1,6 @@
-在项目 `UseCases` 中可以找到所有的代码。
-
 You can find all the codes in the project `UseCases`.
 
-# using的命名空间 used namespaces
+# used namespaces
 ```csharp
 using System;
 using System.Linq;
@@ -10,7 +8,7 @@ using System.Linq;
 using YiJingFramework.StemsAndBranches;
 ```
 
-# 获取或转换干支到其他类型 to get or convert stems and branches
+# to get or convert stems and branches
 ```csharp
 HeavenlyStem jia = new HeavenlyStem(1);
 HeavenlyStem yi = jia.Next(); // the first stem after Jia
@@ -129,7 +127,7 @@ Console.WriteLine();
 // 60: 癸亥 (Gui Hai)
 ```
 
-# 从字符串转换到干支 to convert from string to stems or branches
+# to convert from string to stems or branches
 ```csharp
 var stemTableInChinese = HeavenlyStem.BuildStringStemTable("C");
 var dictionary = stemTableInChinese.ToDictionary(
