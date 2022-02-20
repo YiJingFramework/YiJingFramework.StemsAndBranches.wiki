@@ -18,3 +18,4 @@ All the packages used by the extensions could be found on [nuget.org](https://ww
 
 - [Attributes](./Extensions_Attributes): 阴阳五行属性 yin-yang and five element attributes
 - [TwelveGrowthPhases](./Extensions_TwelveGrowthPhases): 十二长生（目前只支持五行十二长生） the twelve growth phases (of five elements currently)
+- [MengZhongJi](./Extensions_MengZhongJi): 孟仲季 meng zhong ji

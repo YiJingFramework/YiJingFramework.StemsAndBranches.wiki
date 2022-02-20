@@ -31,7 +31,7 @@ using YiJingFramework.StemsAndBranches;
 
 namespace ExtensionsOfStemsAndBranches
 {
-    public static class TwelveGrowthPhases
+    public static class TwelveGrowthPhasesExtension
     {
         public enum TwelveGrowthPhase
         {
@@ -87,7 +87,7 @@ public void Usage()
         var branchUpper = new EarthlyBranch(2);
         var branchLower = new EarthlyBranch(5);
         var phase = branchUpper.GetFiveElement().GetTwelveGrowthPhase(branchLower);
-        // Here the GetFiveElement() comes from Attributes extension.
+        // Here GetFiveElement() is defined in Attributes extension.
         var str = $"{branchUpper} comes to {branchLower} which is its {phase}";
         Assert.AreEqual("Chou comes to Chen which is its Mu", str);
     }
