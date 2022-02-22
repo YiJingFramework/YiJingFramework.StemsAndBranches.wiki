@@ -31,7 +31,7 @@ using YiJingFramework.StemsAndBranches;
 
 namespace ExtensionsOfStemsAndBranches
 {
-    public static class TwelveGrowthPhasesExtension
+    public static class TwelveGrowthPhasesExtensions
     {
         public enum TwelveGrowthPhase
         {
@@ -94,9 +94,9 @@ public void Usage()
     {
         var element = FiveElement.Fire;
         var branch1 = element.GetBranchByTwelveGrowthPhase(
-            TwelveGrowthPhases.TwelveGrowthPhase.LinGuan);
+            TwelveGrowthPhasesExtensions.TwelveGrowthPhase.LinGuan);
         var branch2 = element.GetBranchByTwelveGrowthPhase(
-            TwelveGrowthPhases.TwelveGrowthPhase.DiWang);
+            TwelveGrowthPhasesExtensions.TwelveGrowthPhase.DiWang);
         Assert.AreEqual(branch1.GetFiveElement(), element);
         Assert.AreEqual(branch2.GetFiveElement(), element);
         // Except Earth, LinGuan and DiWang of a element will be

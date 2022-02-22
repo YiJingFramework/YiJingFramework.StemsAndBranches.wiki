@@ -17,5 +17,5 @@ All the packages used by the extensions could be found on [nuget.org](https://ww
 > Some extensions might be related to some complicated concepts that we can't find an accurate express in English. Please refer to the Chinese description in that case.
 
 - [Attributes](./Extensions_Attributes): 阴阳五行属性 yin-yang and five element attributes
+- [BranchRelationships](./Extensions_BranchRelationships): 地支刑冲破害合（六合） the relationships called Xing, Chong, Po, Hai and He(LiuHe) between the branches
 - [TwelveGrowthPhases](./Extensions_TwelveGrowthPhases): 十二长生（目前只支持五行十二长生） the twelve growth phases (of five elements currently)
-- [MengZhongJi](./Extensions_MengZhongJi): 孟仲季 meng zhong ji
