@@ -1,6 +1,6 @@
 此扩展提供地支刑冲破害合支持。
 
-This extension provides the relationships Xing, Chong, Po, Hai and He between the branches
+This extension provides the relationships Xing, Chong, Po, Hai and He between the branches.
 
 
 ---
